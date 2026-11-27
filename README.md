@@ -2233,4 +2233,6 @@ pip install io codecs stat filecmp fileinput glob fnmatch os.path zipfile tarfil
 
 ## الرخصة
 
-PSF-2.0. المكتبة دي مكتوبة لـ APL، وAPL نفسها مبنية على Python ومرخّصة بنفس رخصة Python.
+كود الربط والكلمات العربية هنا ملك APL ومترخّص PSF-2.0، زي APL وبايثون.
+
+المكتبة بتستدعي io، codecs، stat، filecmp، fileinput، glob، fnmatch، os.path، zipfile، tarfile، gzip، bz2، lzma، pickle، shelve، dbm، dbm.dumb، marshal، plistlib، array، struct، bisect، heapq، queue، types، copy، copyreg، weakref، numbers، abc، contextlib، contextvars، graphlib، xml.dom، xml.dom.minidom، xml.dom.pulldom، xml.sax، xml.sax.handler، xml.sax.saxutils، xml.sax.xmlreader، xml.etree.ElementTree، xml.parsers.expat، unicodedata، difflib، stringprep، reprlib، gettext، locale، والحقوق هناك لأصحابها وبرخصتهم الأصلية. الملف ده مجرد واجهة عربية حواليها.
