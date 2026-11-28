@@ -78,7 +78,7 @@ DF_FUNCS = {
     "BZ_2_فكّ_ضغط": "bz2.BZ2Decompressor",
     "BZ_2_ملف": "bz2.BZ2File",
     # === gettext ===
-    "C2PY": "gettext.c2py",
+    "رمز_C2PY": "gettext.c2py",
     # === xml ===
     "C_14_N_كاتب_هدف": "xml.etree.ElementTree.C14NWriterTarget",
     # === dbm ===
@@ -86,17 +86,17 @@ DF_FUNCS = {
     "DBM_بسيط_افتح": "dbm.dumb.open",
     # === tarfile ===
     "EX_ملف_كائن": "tarfile.ExFileObject",
-    "ITN": "tarfile.itn",
+    "رمز_ITN": "tarfile.itn",
     # === locale ===
     "NL_معلومات_اللغة": "locale.nl_langinfo",
     # === tarfile ===
-    "NTI": "tarfile.nti",
-    "NTS": "tarfile.nts",
+    "رمز_NTI": "tarfile.nti",
+    "رمز_NTS": "tarfile.nts",
     # === xml ===
     # === zipfile ===
     "PY_أرشيف_مضغوط_ملف": "zipfile.PyZipFile",
     # === tarfile ===
-    "STN": "tarfile.stn",
+    "رمز_STN": "tarfile.stn",
     # === codecs ===
     "UTF_16_B_رمّز": "codecs.utf_16_be_encode",
     "UTF_16_B_فكّ_ترميز": "codecs.utf_16_be_decode",
@@ -2188,7 +2188,7 @@ DF_METHODS = {
 DF_PROPS = {
     # خصائص الأصناف
     # === difflib ===
-    "B": "b",
+    "رمز_B": "b",
     # === bz2 ===
     "BZ_2_فكّ_ضغط_غير_مستخدم_بيانات": "unused_data",
     "BZ_2_فكّ_ضغط_نهاية_الملف": "eof",
@@ -2203,14 +2203,14 @@ DF_PROPS = {
     "EX_ملف_كائن_خام": "raw",
     "EX_ملف_كائن_مغلق": "closed",
     "EX_ملف_كائن_وضع": "mode",
-    "GID": "gid",
+    "رمز_GID": "gid",
     # === gettext ===
     "LE_سحري": "LE_MAGIC",
     # === zipfile ===
     "PY_أرشيف_مضغوط_ملف_تعليق": "comment",
     "PY_أرشيف_مضغوط_ملف_مؤشر_ملف": "fp",
     # === tarfile ===
-    "UID": "uid",
+    "رمز_UID": "uid",
     # === xml ===
     "XML_شجرة_عناصر_عنصر_شجرة_سمة": "attrib",
     "XML_شجرة_عناصر_عنصر_شجرة_كيان": "entity",
@@ -2885,8 +2885,8 @@ DF_CONSTS = {
     # === xml ===
     "HTML_فارغ": "xml.etree.ElementTree.HTML_EMPTY",
     # === lzma ===
-    "MF_BT_2": "lzma.MF_BT2",
-    "MF_BT_3": "lzma.MF_BT3",
+    "رمز_MF_BT_2": "lzma.MF_BT2",
+    "رمز_MF_BT_3": "lzma.MF_BT3",
     # === tarfile ===
     "POSIX_سحري": "tarfile.POSIX_MAGIC",
     # === stat ===
@@ -2899,7 +2899,7 @@ DF_CONSTS = {
     "SF_لقطة": "stat.SF_SNAPSHOT",
     "SF_مؤرشَف": "stat.SF_ARCHIVED",
     "SF_مقيّد": "stat.SF_RESTRICTED",
-    "ST_GID": "stat.ST_GID",
+    "رمز_ST_GID": "stat.ST_GID",
     "ST_حجم": "stat.ST_SIZE",
     "ST_عدد_الروابط": "stat.ST_NLINK",
     "ST_وقت_الإنشاء": "stat.ST_CTIME",
