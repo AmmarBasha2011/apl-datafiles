@@ -1,6 +1,6 @@
 # مكتبة datafiles للغة APL
 
-كلمات عربية للغة APL تلف io, codecs, stat, filecmp, fileinput, glob, fnmatch, os.path, zipfile, tarfile, gzip, bz2, lzma, pickle, shelve, dbm, dbm.dumb, marshal, plistlib, array, struct, bisect, heapq, queue, types, copy, copyreg, weakref, numbers, abc, contextlib, contextvars, graphlib, xml.dom, xml.dom.minidom, xml.dom.pulldom, xml.sax, xml.sax.handler, xml.sax.saxutils, xml.sax.xmlreader, xml.etree.ElementTree, xml.parsers.expat, unicodedata, difflib, stringprep, reprlib, gettext, locale.
+كلمات عربية للغة APL تلف io, codecs, stat, filecmp, fileinput, glob, fnmatch, os, zipfile, tarfile, gzip, bz2, lzma, pickle, shelve, dbm, marshal, plistlib, array, struct, bisect, heapq, queue, types, copy, copyreg, weakref, numbers, abc, contextlib, contextvars, graphlib, xml, unicodedata, difflib, stringprep, reprlib, gettext, locale.
 
 ## التثبيت
 
@@ -16,7 +16,7 @@
 
 ## الاستخدام
 
-المكتبة بتلف حزمة Python اسمها io، codecs، stat، filecmp، fileinput، glob، fnmatch، os.path، zipfile، tarfile، gzip، bz2، lzma، pickle، shelve، dbm، dbm.dumb، marshal، plistlib، array، struct، bisect، heapq، queue، types، copy، copyreg، weakref، numbers، abc، contextlib، contextvars، graphlib، xml.dom، xml.dom.minidom، xml.dom.pulldom، xml.sax، xml.sax.handler، xml.sax.saxutils، xml.sax.xmlreader، xml.etree.ElementTree، xml.parsers.expat، unicodedata، difflib، stringprep، reprlib، gettext، locale، فلازم تكون متسطبة:
+المكتبة بتلف حزمة Python اسمها io، codecs، stat، filecmp، fileinput، glob، fnmatch، os، zipfile، tarfile، gzip، bz2، lzma، pickle، shelve، dbm، marshal، plistlib، array، struct، bisect، heapq، queue، types، copy، copyreg، weakref، numbers، abc، contextlib، contextvars، graphlib، xml، unicodedata، difflib، stringprep، reprlib، gettext، locale، فلازم تكون متسطبة:
 
 ```
 pip install io codecs stat filecmp fileinput glob fnmatch os.path zipfile tarfile gzip bz2 lzma pickle shelve dbm dbm.dumb marshal plistlib array struct bisect heapq queue types copy copyreg weakref numbers abc contextlib contextvars graphlib xml.dom xml.dom.minidom xml.dom.pulldom xml.sax xml.sax.handler xml.sax.saxutils xml.sax.xmlreader xml.etree.ElementTree xml.parsers.expat unicodedata difflib stringprep reprlib gettext locale
@@ -2235,4 +2235,4 @@ pip install io codecs stat filecmp fileinput glob fnmatch os.path zipfile tarfil
 
 كود الربط والكلمات العربية هنا ملك APL ومترخّص PSF-2.0، زي APL وبايثون.
 
-المكتبة بتستدعي io، codecs، stat، filecmp، fileinput، glob، fnmatch، os.path، zipfile، tarfile، gzip، bz2، lzma، pickle، shelve، dbm، dbm.dumb، marshal، plistlib، array، struct، bisect، heapq، queue، types، copy، copyreg، weakref، numbers، abc، contextlib، contextvars، graphlib، xml.dom، xml.dom.minidom، xml.dom.pulldom، xml.sax، xml.sax.handler، xml.sax.saxutils، xml.sax.xmlreader، xml.etree.ElementTree، xml.parsers.expat، unicodedata، difflib، stringprep، reprlib، gettext، locale، والحقوق هناك لأصحابها وبرخصتهم الأصلية. الملف ده مجرد واجهة عربية حواليها.
+المكتبة بتستدعي io، codecs، stat، filecmp، fileinput، glob، fnmatch، os، zipfile، tarfile، gzip، bz2، lzma، pickle، shelve، dbm، marshal، plistlib، array، struct، bisect، heapq، queue، types، copy، copyreg، weakref، numbers، abc، contextlib، contextvars، graphlib، xml، unicodedata، difflib، stringprep، reprlib، gettext، locale، والحقوق هناك لأصحابها وبرخصتهم الأصلية. الملف ده مجرد واجهة عربية حواليها.
