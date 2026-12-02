@@ -154,7 +154,6 @@ DF_FUNCS = {
     # === codecs ===
     "ألغِ_التسجيل": "codecs.unregister",
     # === queue ===
-    "أوقف_لأسفل": "queue.ShutDown",
     # === dbm ===
     "أي_قاعدة": "dbm.whichdb",
     # === pickle ===
@@ -226,9 +225,7 @@ DF_FUNCS = {
     # === contextlib ===
     # === heapq ===
     "ادفع_للكومة": "heapq.heappush",
-    "ادفع_للكومة_أقصى": "heapq.heappush_max",
     "ادفع_واسحب": "heapq.heappushpop",
-    "ادفع_واسحب_أقصى": "heapq.heappushpop_max",
     # === os ===
     # === gettext ===
     "اربط_نطاق_النص": "gettext.bindtextdomain",
@@ -240,14 +237,12 @@ DF_FUNCS = {
     "استبدل_أخطاء": "codecs.replace_errors",
     # === heapq ===
     "استبدل_القمة": "heapq.heapreplace",
-    "استبدل_قمة_الكومة_أقصى": "heapq.heapreplace_max",
     # === tarfile ===
     "استخرج_خطأ": "tarfile.ExtractError",
     # === difflib ===
     "استعد": "difflib.restore",
     # === heapq ===
     "اسحب_من_الكومة": "heapq.heappop",
-    "اسحب_من_الكومة_أقصى": "heapq.heappop_max",
     # === xml ===
     "اسحب_نموذج_كائن": "xml.dom.pulldom.PullDOM",
     # === os ===
@@ -302,7 +297,6 @@ DF_FUNCS = {
     "اكتب_قائمة": "plistlib.dump",
     # === copyreg ===
     # === copy ===
-    "انسخ_استبدل": "copy.replace",
     # === contextvars ===
     # === copy ===
     "انسخ_عميقاً_2": "copy.deepcopy",
@@ -315,7 +309,6 @@ DF_FUNCS = {
     # === io ===
     "بايت_تدفق": "io.BytesIO",
     # === copyreg ===
-    "بايكن_أعلى": "copyreg.pickle_super",
     "بايكن_اتحاد": "copyreg.pickle_union",
     # === pickle ===
     "بايكن_خطأ_2": "pickle.PickleError",
@@ -359,7 +352,6 @@ DF_FUNCS = {
     "تدفق_كاتب": "codecs.StreamWriter",
     "تدفق_مُعادِل_الترميز": "codecs.StreamRecoder",
     # === glob ===
-    "ترجم": "glob.translate",
     # === xml ===
     "تسلسل_هرمي_اطلب_خطأ": "xml.dom.HierarchyRequestErr",
     # === io ===
@@ -412,7 +404,6 @@ DF_FUNCS = {
     "حمّل_مارشال": "marshal.loads",
     # === heapq ===
     "حوّل_إلى_كومة": "heapq.heapify",
-    "حوّل_إلى_كومة_أقصى": "heapq.heapify_max",
     # === locale ===
     "حوّل_للمقارنة": "locale.strxfrm",
     # === tarfile ===
@@ -443,7 +434,6 @@ DF_FUNCS = {
     # === unicodedata ===
     "رتبة_التركيب": "unicodedata.combining",
     # === fnmatch ===
-    "رشّح_المعكوس": "fnmatch.filterfalse",
     # === tarfile ===
     "رشّح_خطأ": "tarfile.FilterError",
     # === fnmatch ===
@@ -523,7 +513,6 @@ DF_FUNCS = {
     "طابور_ممتلئ_2": "queue.Full",
     "طابور_وقت": "queue.time",
     # === io ===
-    "عام_اسم_مستعار": "io.GenericAlias",
     # === numbers ===
     "عدد_2": "numbers.Number",
     # === gettext ===
@@ -603,7 +592,6 @@ DF_FUNCS = {
     # === weakref ===
     "قابل_للاستدعاء_وكيل_نوع": "weakref.CallableProxyType",
     # === io ===
-    "قارئ": "io.Reader",
     # === xml ===
     "قارئ_إكس_إم_إم": "xml.sax.xmlreader.XMLReader",
     # === io ===
@@ -619,7 +607,6 @@ DF_FUNCS = {
     "قيمة_عددية": "unicodedata.numeric",
     "قيمة_عشرية": "unicodedata.decimal",
     # === io ===
-    "كاتب": "io.Writer",
     "كاتب_مخزّن": "io.BufferedWriter",
     # === zipfile ===
     "كبير_أرشيف_مضغوط_ملف": "zipfile.LargeZipFile",
@@ -2891,14 +2878,10 @@ DF_CONSTS = {
     "POSIX_سحري": "tarfile.POSIX_MAGIC",
     # === stat ===
     "SF_أضف_ذيلياً": "stat.SF_APPEND",
-    "SF_بلا_بيانات": "stat.SF_DATALESS",
     "SF_بلا_رابط": "stat.SF_NOUNLINK",
-    "SF_رابط_نير": "stat.SF_FIRMLINK",
     "SF_غير_قابل_للتعديل": "stat.SF_IMMUTABLE",
-    "SF_قابل_للتعيين": "stat.SF_SETTABLE",
     "SF_لقطة": "stat.SF_SNAPSHOT",
     "SF_مؤرشَف": "stat.SF_ARCHIVED",
-    "SF_مقيّد": "stat.SF_RESTRICTED",
     "رمز_ST_GID": "stat.ST_GID",
     "ST_حجم": "stat.ST_SIZE",
     "ST_عدد_الروابط": "stat.ST_NLINK",
@@ -2909,7 +2892,6 @@ DF_CONSTS = {
     "T_تنسيق": "locale.T_FMT",
     "T_تنسيق_ص_أو_م": "locale.T_FMT_AMPM",
     # === stat ===
-    "UF_قابل_للتعيين": "stat.UF_SETTABLE",
     "UF_مخفي": "stat.UF_HIDDEN",
     # === xml ===
     "XHTML_نطاق_اسم": "xml.dom.XHTML_NAMESPACE",
@@ -2929,7 +2911,6 @@ DF_CONSTS = {
     # === zipfile ===
     "أرشيف_مضغوط_64_إصدار": "zipfile.ZIP64_VERSION",
     "أرشيف_مضغوط_64_حدّ": "zipfile.ZIP64_LIMIT",
-    "أرشيف_مضغوط_ضغط_zstandard": "zipfile.ZIP_ZSTANDARD",
     "أرشيف_مضغوط_عدد_الملفات_حدّ": "zipfile.ZIP_FILECOUNT_LIMIT",
     # === xml ===
     "أصلي_ترميز": "xml.parsers.expat.native_encoding",
@@ -2969,7 +2950,6 @@ DF_CONSTS = {
     # === io ===
     "افتراضي_مخزن_مؤقت_حجم": "io.DEFAULT_BUFFER_SIZE",
     # === gzip ===
-    "اقرأ_مخزن_مؤقت_حجم": "gzip.READ_BUFFER_SIZE",
     # === pickle ===
     "التالي_مخزن_مؤقت": "pickle.NEXT_BUFFER",
     # === os ===
