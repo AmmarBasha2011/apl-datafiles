@@ -2211,6 +2211,8 @@ pip install io codecs stat filecmp fileinput glob fnmatch os.path zipfile tarfil
 | `نوع_المستند` | `doctype` | خاصية |
 | `نوع_مخزن_المحارف` | `charbuffertype` | خاصية |
 | `نوع_معلومات_اسم` | `name` | خاصية |
+| `اربط_مسارين` | `os.path.join` | دالة |
+| `مصفوفة` | `array.array` | دالة |
 
 ## الملفات
 
