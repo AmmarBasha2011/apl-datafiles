@@ -81,7 +81,6 @@ pip install io codecs stat filecmp fileinput glob fnmatch os.path zipfile tarfil
 | `أكبر_ن` | `heapq.nlargest` | دالة |
 | `ألغ_الإقليم` | `locale.delocalize` | دالة |
 | `ألغِ_التسجيل` | `codecs.unregister` | دالة |
-| `أوقف_لأسفل` | `queue.ShutDown` | دالة |
 | `أي_قاعدة` | `dbm.whichdb` | دالة |
 | `أي_وحدة` | `pickle.whichmodule` | دالة |
 | `إدخال` | `fileinput.input` | دالة |
@@ -123,20 +122,16 @@ pip install io codecs stat filecmp fileinput glob fnmatch os.path zipfile tarfil
 | `احصل_معرّف` | `reprlib.get_ident` | دالة |
 | `احصل_نموذج_كائن_تنفيذ` | `xml.dom.getDOMImplementation` | دالة |
 | `ادفع_للكومة` | `heapq.heappush` | دالة |
-| `ادفع_للكومة_أقصى` | `heapq.heappush_max` | دالة |
 | `ادفع_واسحب` | `heapq.heappushpop` | دالة |
-| `ادفع_واسحب_أقصى` | `heapq.heappushpop_max` | دالة |
 | `اربط_نطاق_النص` | `gettext.bindtextdomain` | دالة |
 | `اربط_نطاق_النص_مجموعة_الرموز` | `locale.bind_textdomain_codeset` | دالة |
 | `استبدال_شرطة_أخطاء` | `codecs.backslashreplace_errors` | دالة |
 | `استبدال_مرجع_إكس_إم_إم_أخطاء` | `codecs.xmlcharrefreplace_errors` | دالة |
 | `استبدل_أخطاء` | `codecs.replace_errors` | دالة |
 | `استبدل_القمة` | `heapq.heapreplace` | دالة |
-| `استبدل_قمة_الكومة_أقصى` | `heapq.heapreplace_max` | دالة |
 | `استخرج_خطأ` | `tarfile.ExtractError` | دالة |
 | `استعد` | `difflib.restore` | دالة |
 | `اسحب_من_الكومة` | `heapq.heappop` | دالة |
-| `اسحب_من_الكومة_أقصى` | `heapq.heappop_max` | دالة |
 | `اسحب_نموذج_كائن` | `xml.dom.pulldom.PullDOM` | دالة |
 | `اسم_الأساس` | `os.path.basename` | دالة |
 | `اسم_المجلد` | `os.path.dirname` | دالة |
@@ -163,12 +158,10 @@ pip install io codecs stat filecmp fileinput glob fnmatch os.path zipfile tarfil
 | `اكتب32` | `gzip.write32u` | دالة |
 | `اكتب_بايكن` | `pickle.dump` | دالة |
 | `اكتب_قائمة` | `plistlib.dump` | دالة |
-| `انسخ_استبدل` | `copy.replace` | دالة |
 | `انسخ_عميقاً_2` | `copy.deepcopy` | دالة |
 | `اهرب_إكس_إم_إم` | `xml.sax.saxutils.escape` | دالة |
 | `بالكامل_موثوق_رشّح` | `tarfile.fully_trusted_filter` | دالة |
 | `بايت_تدفق` | `io.BytesIO` | دالة |
-| `بايكن_أعلى` | `copyreg.pickle_super` | دالة |
 | `بايكن_اتحاد` | `copyreg.pickle_union` | دالة |
 | `بايكن_خطأ_2` | `pickle.PickleError` | دالة |
 | `بايكن_مركّب` | `copyreg.pickle_complex` | دالة |
@@ -195,7 +188,6 @@ pip install io codecs stat filecmp fileinput glob fnmatch os.path zipfile tarfil
 | `تدفق_قارئ_كاتب` | `codecs.StreamReaderWriter` | دالة |
 | `تدفق_كاتب` | `codecs.StreamWriter` | دالة |
 | `تدفق_مُعادِل_الترميز` | `codecs.StreamRecoder` | دالة |
-| `ترجم` | `glob.translate` | دالة |
 | `تسلسل_هرمي_اطلب_خطأ` | `xml.dom.HierarchyRequestErr` | دالة |
 | `تصاعدي_سطر_جديد_مفكّك` | `io.IncrementalNewlineDecoder` | دالة |
 | `تصاعدي_محلل` | `xml.sax.xmlreader.IncrementalParser` | دالة |
@@ -224,7 +216,6 @@ pip install io codecs stat filecmp fileinput glob fnmatch os.path zipfile tarfil
 | `حمّل_قائمة` | `plistlib.loads` | دالة |
 | `حمّل_مارشال` | `marshal.loads` | دالة |
 | `حوّل_إلى_كومة` | `heapq.heapify` | دالة |
-| `حوّل_إلى_كومة_أقصى` | `heapq.heapify_max` | دالة |
 | `حوّل_للمقارنة` | `locale.strxfrm` | دالة |
 | `خارج_وجهة_خطأ` | `tarfile.OutsideDestinationError` | دالة |
 | `خاص_ملف_خطأ` | `tarfile.SpecialFileError` | دالة |
@@ -242,7 +233,6 @@ pip install io codecs stat filecmp fileinput glob fnmatch os.path zipfile tarfil
 | `دالة_صنف_مجردة` | `abc.abstractclassmethod` | دالة |
 | `رأس_خطأ` | `tarfile.HeaderError` | دالة |
 | `رتبة_التركيب` | `unicodedata.combining` | دالة |
-| `رشّح_المعكوس` | `fnmatch.filterfalse` | دالة |
 | `رشّح_خطأ` | `tarfile.FilterError` | دالة |
 | `رشّح_نمطياً` | `fnmatch.filter` | دالة |
 | `رف` | `shelve.Shelf` | دالة |
@@ -287,7 +277,6 @@ pip install io codecs stat filecmp fileinput glob fnmatch os.path zipfile tarfil
 | `طابور_فارغ_2` | `queue.Empty` | دالة |
 | `طابور_ممتلئ_2` | `queue.Full` | دالة |
 | `طابور_وقت` | `queue.time` | دالة |
-| `عام_اسم_مستعار` | `io.GenericAlias` | دالة |
 | `عدد_2` | `numbers.Number` | دالة |
 | `عدم_ترجمات` | `gettext.NullTranslations` | دالة |
 | `عرض_آسيوي` | `unicodedata.east_asian_width` | دالة |
@@ -337,7 +326,6 @@ pip install io codecs stat filecmp fileinput glob fnmatch os.path zipfile tarfil
 | `في_جدول_توحيد9` | `stringprep.in_table_c9` | دالة |
 | `قائمة_نسّق` | `plistlib.PlistFormat` | دالة |
 | `قابل_للاستدعاء_وكيل_نوع` | `weakref.CallableProxyType` | دالة |
-| `قارئ` | `io.Reader` | دالة |
 | `قارئ_إكس_إم_إم` | `xml.sax.xmlreader.XMLReader` | دالة |
 | `قارئ_مخزّن` | `io.BufferedReader` | دالة |
 | `قارن` | `filecmp.cmp` | دالة |
@@ -346,7 +334,6 @@ pip install io codecs stat filecmp fileinput glob fnmatch os.path zipfile tarfil
 | `قاموس_قيم_ضعيفة` | `weakref.WeakValueDictionary` | دالة |
 | `قيمة_عددية` | `unicodedata.numeric` | دالة |
 | `قيمة_عشرية` | `unicodedata.decimal` | دالة |
-| `كاتب` | `io.Writer` | دالة |
 | `كاتب_مخزّن` | `io.BufferedWriter` | دالة |
 | `كبير_أرشيف_مضغوط_ملف` | `zipfile.LargeZipFile` | دالة |
 | `كرّر_التحليل` | `xml.etree.ElementTree.iterparse` | دالة |
