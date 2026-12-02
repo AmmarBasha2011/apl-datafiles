@@ -800,6 +800,8 @@ DF_FUNCS = {
     # === codecs ===
     "يونيكود_هرب_رمّز": "codecs.unicode_escape_encode",
     # === contextlib ===
+    "اربط_مسارين": "os.path.join",
+    "مصفوفة": "array.array",
 }
 
 
@@ -3325,12 +3327,10 @@ IMPORT_STATEMENT = "import io, codecs, stat, filecmp, fileinput, glob, fnmatch, 
 DF_HELP = [
     "# datafiles — البيانات والملفات (io, zipfile, pickle, xml, os.path)",
     "اربط_مسارين(أ, ب)              - ربط مسارين",
-    "حجم_ملف(مسار)                  - حجم ملف",
-    "بحث_نمطي(نمط)                  - بحث عن ملفات",
-    "ملف_مضغوط(مسار) / اعمل_أرشيفاً - ضغط zip",
+
     "أفرغ_بايكن(كائن) / حمّل_بايكن   - تسلسل pickle",
-    "عنصر(اسم, صنف)                 - بناء عنصر XML",
+
     "حلل_شجرة(ملف)                  - تحليل XML",
     "مصفوفة(نوع) / احزم_بنية        - array / struct",
-    "طابور() / كتلة_مصفوفات_ضعيفة   - queue / weakref",
+
 ]
