@@ -801,7 +801,7 @@ DF_FUNCS = {
     "يونيكود_هرب_رمّز": "codecs.unicode_escape_encode",
     # === contextlib ===
     "اربط_مسارين": "os.path.join",
-    "مصفوفة": "array.array",
+    "مصفوفة_أرقام": "array.array",
 }
 
 
