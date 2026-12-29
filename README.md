@@ -1,3 +1,5 @@
+Last updated: 2026-12-02
+
 # مكتبة datafiles للغة APL
 
 كلمات عربية للغة APL تلف io, codecs, stat, filecmp, fileinput, glob, fnmatch, os, zipfile, tarfile, gzip, bz2, lzma, pickle, shelve, dbm, marshal, plistlib, array, struct, bisect, heapq, queue, types, copy, copyreg, weakref, numbers, abc, contextlib, contextvars, graphlib, xml, unicodedata, difflib, stringprep, reprlib, gettext, locale.
